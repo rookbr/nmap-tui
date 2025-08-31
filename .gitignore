@@ -1,0 +1,16 @@
+# Build artifacts
+*.o
+*.a
+*.so
+nmap-tui
+
+# Deps/metadata
+*.d
+
+# Editors
+.vscode/
+*.swp
+
+# Runtime outputs
+scans/
+scan_results_*.txt
